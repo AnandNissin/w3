@@ -2102,7 +2102,7 @@ iframe{
 
     font-family:'Parisienne', cursive !important;
 
-    font-size:32px !important;
+    font-size:24px !important;
 
     line-height:1.7 !important;
 
@@ -2143,7 +2143,7 @@ iframe{
 
     /*font-family:'Parisienne', cursive !important;*/
 
-    font-size:16px !important;
+    font-size:12px !important;
 
     line-height:1.7 !important;
 
@@ -2162,13 +2162,13 @@ iframe{
 
     .footer p.footer-compliment-text{
 
-        font-size:32px !important;
+        font-size:24px !important;
 
         line-height:1.7 !important;
     }
 
     .footer span.footer-compliment-name{
 
-        font-size:16px !important;
+        font-size:12px !important;
     }
 }
