@@ -462,26 +462,18 @@
 
                 if(bgMusic){
 
+                    bgMusic.muted = false;
                     bgMusic.volume = 0.4;
 
-                    bgMusic.muted = true;
+                    bgMusic.play().then(() => {
 
-                    const playPromise = bgMusic.play();
-
-                    if(playPromise !== undefined){
-
-                        playPromise.then(() => {
-
-                            bgMusic.muted = false;
-
-                            console.log('Wedding music started');
+                        console.log('Wedding music started');
 
                     }).catch((err) => {
 
-                        console.error('Music playback failed:', err);
+                        console.warn('Music playback failed:', err);
 
                     });
-                    }
                 }
 
                 // 2. Triangles open
@@ -536,7 +528,7 @@
                 }, 180);
             }
 
-            overlay.addEventListener('pointerdown', openInvitation, {once:true});
+            overlay.addEventListener('click', openInvitation, {once:true});
         }
     })();
     </script>
@@ -565,10 +557,8 @@
     id="bg-music"
     preload="auto"
     loop
-    autoplay
     playsinline
-    webkit-playsinline
-    muted>
+    webkit-playsinline>
     <source src="song.mp3" type="audio/mpeg">
     </audio>
 
