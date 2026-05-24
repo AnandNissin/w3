@@ -920,8 +920,8 @@ body{
 
     linear-gradient(
         180deg,
-        rgba(255,250,246,0.30),
-        rgba(255,248,244,0.38)
+        rgba(121, 104, 90, 0.3),
+        rgba(0, 0, 0, 0.38)
     );
 
     pointer-events:none;
@@ -1273,37 +1273,7 @@ body{
     transform:translateY(0);
 }
 
-/* FOOTER */
 
-.footer{
-
-    padding:
-    40px 20px 60px;
-
-    text-align:center;
-}
-
-.footer h2{
-
-    font-family:
-    'Cormorant Garamond',
-    serif;
-
-    font-size:min(40px, 8vw);
-
-    margin-bottom:12px;
-
-    white-space:nowrap;
-}
-
-.footer p{
-
-    font-size:min(10px, 2vw);
-
-    letter-spacing:3px;
-
-    white-space:nowrap;
-}
 
 /* MOBILE */
 
@@ -1543,8 +1513,7 @@ body.intro-active.intro-revealing > *:not(#intro-overlay){
 .invitation-card,
 .countdown-card,
 .calendar-card,
-.venue-section-card,
-.footer{
+.venue-section-card{
 
     width:100%;
 
@@ -2101,6 +2070,10 @@ iframe{
     }
 }
 
+
+/* MOBILE */
+/* No manual mobile overrides — `clamp()` handles responsive scaling. */
+
 /* =========================================
    REMOVE AGGRESSIVE NOWRAP
 ========================================= */
@@ -2121,3 +2094,81 @@ iframe{
 }
 
 
+/* =========================================
+   FORCE FOOTER TYPOGRAPHY
+========================================= */
+
+.footer p.footer-compliment-text{
+
+    font-family:'Parisienne', cursive !important;
+
+    font-size:32px !important;
+
+    line-height:1.7 !important;
+
+    color:#ffffff !important;
+
+    font-weight:400 !important;
+
+    letter-spacing:0 !important;
+
+    text-align:center !important;
+
+    white-space:normal !important;
+
+    margin:0 auto !important;
+
+    width:100% !important;
+
+    max-width:1200px !important;
+
+    text-shadow:none !important;
+
+    transform:none !important;
+
+    filter:none !important;
+
+    -webkit-font-smoothing:antialiased;
+
+    text-rendering:optimizeLegibility;
+}
+
+.footer span.footer-compliment-name{
+
+    display:block !important;
+
+    margin-top:14px !important;
+
+    margin-bottom:1.6em !important;
+
+    /*font-family:'Parisienne', cursive !important;*/
+
+    font-size:16px !important;
+
+    line-height:1.7 !important;
+
+    color:#ffffff !important;
+
+    font-weight:400 !important;
+
+    letter-spacing:0 !important;
+
+    text-align:center !important;
+}
+
+/* MOBILE */
+
+@media(max-width:430px){
+
+    .footer p.footer-compliment-text{
+
+        font-size:32px !important;
+
+        line-height:1.7 !important;
+    }
+
+    .footer span.footer-compliment-name{
+
+        font-size:16px !important;
+    }
+}
